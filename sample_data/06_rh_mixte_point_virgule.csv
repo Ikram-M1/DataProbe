@@ -1,0 +1,907 @@
+département;niveau_poste;niveau_études;âge;ancienneté_ans;salaire_annuel_eur;évaluation_annuelle;nb_formations;distance_domicile_km;télétravail_jours;heures_sup_mois;mode_transport;depart
+Logistique;confirmé;Master;31;2.7;34400.0;2;2;14.0;0;9;transports en commun;oui
+Comptabilité;junior;Bac;23;3.0;27700.0;4;2;20.1;1;3;voiture;non
+Production;confirmé;Master;36;0.4;37400.0;3;1;6.9;0;4;à pied;oui
+Informatique;junior;Bac;34;14.0;34400.0;2;0;15.2;2;17;transports en commun;non
+Informatique;confirmé;Master;34;6.6;40600.0;5;0;19.8;1;2;voiture;non
+Informatique;manager;Licence;24;4.0;65400.0;2;0;2.3;0;4;voiture;non
+Production;confirmé;Master;28;1.4;31800.0;4;2;12.9;0;1;transports en commun;oui
+Logistique;junior;Licence;28;5.1;29600.0;2;0;10.1;1;18;voiture;oui
+Ressources humaines;manager;Master;36;4.3;64400.0;3;3;26.2;1;1;transports en commun;non
+Marketing;confirmé;Licence;34;7.0;37500.0;4;0;4.8;0;3;à pied;non
+Marketing;junior;Master;40;7.8;25400.0;2;3;20.7;1;4;voiture;oui
+Informatique;confirmé;Master;35;1.6;41100.0;4;1;15.5;0;0;à pied;non
+Informatique;confirmé;Licence;24;2.8;39800.0;3;1;8.0;0;20;voiture;non
+Marketing;manager;Licence;35;5.2;62400.0;3;0;15.2;4;4;voiture;non
+Informatique;confirmé;Master;49;5.9;42000.0;4;0;3.1;2;10;voiture;non
+Production;senior;Master;41;9.3;42700.0;4;2;26.4;0;7;voiture;non
+Production;senior;Master;40;15.2;46200.0;3;1;22.0;0;5;vélo;non
+Marketing;confirmé;Licence;22;2.0;37300.0;4;2;7.4;4;2;transports en commun;non
+Logistique;senior;Licence;36;7.5;42800.0;4;2;13.9;0;4;voiture;non
+Informatique;senior;Master;22;1.9;56500.0;3;1;17.9;3;6;voiture;non
+Ressources humaines;junior;Bac;49;3.5;29500.0;3;0;43.4;0;9;voiture;oui
+Marketing;manager;Licence;31;10.0;57600.0;2;3;32.1;1;14;voiture;non
+Production;manager;Bac;29;2.1;62300.0;4;3;24.4;0;4;voiture;non
+Marketing;confirmé;Licence;43;2.0;33100.0;3;1;17.6;3;7;voiture;non
+Marketing;confirmé;Master;22;2.0;37300.0;4;3;12.7;4;34;voiture;non
+Comptabilité;confirmé;Licence;23;3.0;36900.0;3;0;2.9;4;11;vélo;non
+Production;confirmé;Bac;36;12.1;35100.0;2;3;17.5;0;10;transports en commun;non
+Informatique;junior;Licence;44;5.7;29400.0;4;0;28.1;0;1;à pied;non
+Logistique;confirmé;Licence;28;8.0;35700.0;3;1;29.5;0;11;transports en commun;non
+Production;confirmé;Master;40;0.6;38700.0;3;1;6.1;0;5;transports en commun;non
+Logistique;senior;Licence;36;3.8;47300.0;3;1;4.3;0;2;voiture;non
+Production;junior;Master;51;7.4;23600.0;4;0;18.3;0;6;à pied;oui
+Informatique;senior;Master;35;6.2;48300.0;4;2;22.1;4;4;voiture;non
+Informatique;junior;Licence;24;2.3;32600.0;4;0;18.5;1;21;voiture;non
+Logistique;junior;Master;38;3.2;28400.0;5;1;13.8;1;5;transports en commun;non
+Ressources humaines;confirmé;Doctorat;35;3.5;38400.0;4;3;18.6;0;1;voiture;non
+Production;confirmé;Master;36;16.0;30700.0;4;4;1.4;0;23;à pied;non
+Informatique;junior;Master;32;2.2;25700.0;3;3;8.9;2;6;voiture;non
+Informatique;junior;Doctorat;35;2.0;30400.0;3;2;22.4;4;10;transports en commun;non
+Production;confirmé;Bac;46;3.7;38500.0;2;2;16.7;0;3;voiture;non
+Ressources humaines;senior;Licence;37;9.6;46300.0;3;2;10.0;2;13;voiture;non
+Comptabilité;confirmé;Licence;33;9.1;39800.0;4;1;45.1;0;14;voiture;non
+Logistique;junior;Master;52;6.7;32800.0;4;4;19.6;1;12;voiture;non
+Comptabilité;junior;Licence;39;5.2;27900.0;3;0;3.5;4;11;voiture;non
+Marketing;confirmé;Bac;46;8.0;35100.0;4;1;42.4;2;17;transports en commun;non
+Marketing;confirmé;Master;40;1.4;36900.0;4;1;18.1;3;10;transports en commun;non
+Production;manager;Master;24;1.9;50900.0;2;0;15.0;0;8;vélo;oui
+Ressources humaines;confirmé;Bac;39;9.0;37500.0;4;1;9.8;2;5;à pied;non
+Ressources humaines;manager;Licence;26;6.0;61700.0;4;2;39.8;4;23;voiture;non
+Marketing;confirmé;Master;45;2.2;31400.0;3;4;9.9;2;17;voiture;oui
+Logistique;senior;Licence;36;2.4;43600.0;4;2;10.5;1;7;à pied;oui
+Marketing;junior;Licence;38;5.6;27100.0;2;1;5.3;2;17;vélo;non
+Marketing;confirmé;Licence;32;9.4;37900.0;3;0;9.8;3;18;voiture;non
+Comptabilité;junior;Doctorat;37;4.2;29800.0;3;3;13.2;1;0;voiture;non
+Informatique;confirmé;Bac;33;7.9;37500.0;3;2;15.2;2;8;à pied;non
+Production;confirmé;Master;27;7.0;36300.0;4;1;43.2;0;16;vélo;non
+Ressources humaines;junior;Master;58;2.0;28300.0;3;1;24.7;0;7;voiture;oui
+Comptabilité;confirmé;Licence;26;4.4;32100.0;3;3;18.9;0;5;voiture;oui
+Informatique;confirmé;Master;49;7.6;37000.0;4;1;9.0;1;3;voiture;non
+Ressources humaines;junior;Master;33;5.2;32400.0;2;2;6.6;1;1;transports en commun;non
+Marketing;senior;Licence;31;11.0;39900.0;4;2;6.6;4;3;à pied;non
+Logistique;confirmé;Master;25;2.9;39900.0;4;3;17.7;1;1;transports en commun;non
+Marketing;confirmé;Master;45;2.7;40300.0;2;2;10.0;0;4;voiture;non
+Informatique;junior;Master;47;14.6;39200.0;4;0;20.5;0;5;voiture;non
+Ressources humaines;junior;Bac;38;2.8;32100.0;3;3;19.2;4;7;voiture;non
+Production;confirmé;Master;34;3.0;32500.0;3;1;26.3;0;7;transports en commun;oui
+Production;junior;Licence;41;5.6;24700.0;3;3;25.5;0;7;transports en commun;oui
+Ressources humaines;junior;Master;22;2.0;35700.0;3;1;9.0;4;13;transports en commun;non
+Marketing;junior;Master;56;3.8;28900.0;4;0;17.0;4;9;voiture;non
+Production;confirmé;Licence;41;2.8;39900.0;4;1;16.7;0;16;voiture;non
+Logistique;confirmé;Master;44;2.9;34200.0;3;1;14.1;0;15;voiture;oui
+Production;confirmé;Bac;41;2.4;31800.0;3;0;33.8;0;9;transports en commun;oui
+Logistique;manager;Licence;35;5.4;55500.0;1;0;11.6;1;14;transports en commun;oui
+Logistique;junior;Licence;28;1.1;30300.0;5;1;13.7;0;5;à pied;oui
+Ressources humaines;senior;Licence;30;8.4;51700.0;4;2;5.1;0;13;voiture;non
+Informatique;manager;Master;41;11.6;67200.0;4;3;6.7;0;2;vélo;non
+Logistique;manager;Master;34;7.2;53400.0;3;1;7.6;0;11;voiture;oui
+Informatique;junior;Bac;39;1.0;32400.0;3;2;2.1;2;6;voiture;non
+Ressources humaines;junior;Licence;22;2.0;27000.0;4;2;36.0;3;11;vélo;oui
+Informatique;junior;Master;26;3.0;30500.0;4;1;10.9;3;2;voiture;non
+Comptabilité;confirmé;Master;29;6.4;32400.0;4;2;10.7;1;13;vélo;non
+Comptabilité;junior;Master;48;12.1;25800.0;4;2;26.7;1;15;vélo;non
+Production;confirmé;Master;40;4.5;46400.0;2;1;28.1;0;6;voiture;non
+Ressources humaines;confirmé;Licence;26;2.5;32000.0;4;2;22.4;0;3;à pied;non
+Production;confirmé;Doctorat;34;12.8;34000.0;3;3;24.7;0;2;voiture;non
+Informatique;confirmé;Licence;36;5.4;47700.0;3;3;6.8;1;3;voiture;non
+Production;confirmé;Bac;48;7.4;37100.0;4;1;0.5;0;16;voiture;non
+Production;senior;Master;45;6.3;56200.0;4;0;6.6;0;10;voiture;non
+Ressources humaines;confirmé;Licence;50;8.7;43600.0;4;0;8.5;0;8;voiture;non
+Logistique;junior;Master;26;2.4;26800.0;3;1;7.1;0;2;voiture;oui
+Logistique;junior;Licence;37;3.0;28300.0;1;2;23.9;0;2;voiture;oui
+Logistique;confirmé;Bac;30;5.6;35500.0;5;2;17.8;0;5;voiture;non
+Logistique;confirmé;Licence;36;0.4;38000.0;4;4;33.7;1;4;à pied;non
+Production;senior;Licence;37;3.1;45800.0;4;2;15.3;0;4;transports en commun;oui
+Production;confirmé;Master;24;4.0;33600.0;3;0;46.4;0;15;voiture;oui
+Production;junior;Licence;31;2.8;26500.0;2;1;12.2;0;2;vélo;oui
+Informatique;confirmé;Bac;35;2.1;40400.0;3;3;5.1;3;5;transports en commun;non
+Logistique;junior;Master;50;2.9;33400.0;3;2;19.2;0;6;voiture;non
+Informatique;junior;Licence;36;5.4;30700.0;4;5;7.7;1;2;transports en commun;non
+Informatique;junior;Licence;30;0.4;32900.0;2;0;15.8;4;12;voiture;non
+Logistique;manager;Master;38;2.6;64000.0;4;1;6.7;1;10;voiture;non
+Ressources humaines;junior;Master;43;3.8;30700.0;5;1;20.2;1;12;transports en commun;non
+Informatique;confirmé;Bac;27;5.5;41800.0;4;2;1.4;4;3;transports en commun;non
+Informatique;manager;Doctorat;47;9.1;65800.0;4;3;18.2;3;10;voiture;non
+Production;junior;Licence;34;9.4;32200.0;4;3;3.4;0;7;voiture;non
+Production;junior;Bac;32;2.3;34400.0;2;1;7.6;0;3;voiture;non
+Production;confirmé;Licence;39;3.7;37000.0;4;0;5.4;0;4;transports en commun;non
+Logistique;senior;Master;40;5.0;44500.0;4;1;15.7;0;2;à pied;non
+Informatique;junior;Licence;49;16.0;36400.0;3;1;24.1;1;14;voiture;non
+Marketing;senior;Master;45;3.1;43200.0;4;1;5.0;1;19;voiture;non
+Marketing;manager;Master;44;7.4;58400.0;4;4;40.6;4;2;voiture;non
+Comptabilité;confirmé;Licence;26;4.4;35000.0;4;1;3.8;2;9;transports en commun;non
+Comptabilité;senior;Master;33;2.9;48200.0;4;3;15.9;2;29;transports en commun;non
+Comptabilité;junior;Master;36;2.2;28600.0;2;2;18.8;3;16;voiture;oui
+Production;junior;Licence;35;6.6;33500.0;3;2;18.0;0;7;vélo;non
+Marketing;senior;Licence;29;2.4;45100.0;5;1;24.5;3;9;transports en commun;non
+Informatique;confirmé;Bac;26;3.7;44000.0;2;2;12.2;3;5;voiture;non
+Marketing;confirmé;Licence;52;4.6;39400.0;4;2;17.7;1;11;voiture;non
+Comptabilité;confirmé;Master;38;7.0;38200.0;3;2;12.2;1;3;voiture;non
+Informatique;confirmé;Bac;46;1.9;43700.0;5;1;12.0;2;6;transports en commun;non
+Ressources humaines;confirmé;Doctorat;41;14.7;38700.0;4;0;27.6;2;7;voiture;non
+Production;senior;Master;40;6.0;45200.0;3;1;31.4;0;4;voiture;non
+Logistique;senior;Master;46;10.6;46500.0;4;2;27.1;1;4;transports en commun;non
+Informatique;senior;Licence;39;4.4;61100.0;4;0;26.1;2;6;voiture;non
+Ressources humaines;junior;Licence;31;3.5;24200.0;3;2;59.7;0;29;voiture;oui
+Production;junior;Master;34;3.0;28200.0;4;0;4.7;0;5;transports en commun;non
+Informatique;confirmé;Master;27;4.4;31400.0;4;3;21.2;2;9;vélo;non
+Production;senior;Master;25;2.3;43800.0;2;5;14.6;0;0;transports en commun;oui
+Logistique;junior;Licence;57;6.2;25700.0;2;4;33.3;1;1;vélo;oui
+Informatique;junior;Master;48;3.7;32600.0;5;2;11.5;2;19;voiture;non
+Production;junior;Master;23;3.0;28300.0;2;4;31.0;0;12;voiture;oui
+Logistique;junior;Licence;43;12.4;33200.0;4;1;17.7;1;6;transports en commun;non
+Informatique;junior;Bac;34;11.2;32500.0;5;1;11.2;1;5;voiture;non
+Informatique;junior;Master;37;0.4;33500.0;4;3;13.6;4;4;vélo;non
+Comptabilité;confirmé;Licence;40;3.7;30600.0;4;1;14.8;2;3;transports en commun;oui
+Marketing;manager;Licence;44;1.6;62000.0;2;3;12.5;4;13;vélo;non
+Production;confirmé;Master;29;2.7;37100.0;4;0;12.0;0;4;vélo;non
+Production;confirmé;Bac;46;12.1;36100.0;3;1;43.8;0;21;transports en commun;non
+Comptabilité;junior;Master;22;2.0;30100.0;2;1;8.3;0;2;vélo;oui
+Ressources humaines;confirmé;Licence;50;9.0;29700.0;3;2;16.6;4;3;voiture;non
+Marketing;confirmé;Bac;23;3.0;38700.0;4;0;21.5;3;6;voiture;non
+Ressources humaines;senior;Bac;38;4.9;46400.0;4;3;22.8;2;5;voiture;oui
+Comptabilité;confirmé;Licence;36;10.4;37600.0;4;1;7.5;1;9;transports en commun;non
+Comptabilité;confirmé;Licence;41;0.5;40200.0;3;1;9.8;4;15;voiture;non
+Ressources humaines;confirmé;Master;32;4.9;35500.0;4;0;23.6;2;4;voiture;non
+Ressources humaines;senior;Licence;29;3.5;47400.0;4;0;1.8;3;6;transports en commun;non
+Informatique;senior;Master;33;2.7;53500.0;4;1;12.5;4;8;voiture;non
+Informatique;confirmé;Master;34;13.1;35800.0;3;0;31.5;4;4;voiture;non
+Ressources humaines;confirmé;Licence;32;6.6;41100.0;3;2;25.1;4;2;voiture;non
+Informatique;junior;Master;30;4.3;30400.0;3;1;27.3;2;9;vélo;non
+Informatique;confirmé;Licence;49;2.0;44700.0;5;2;13.4;4;12;voiture;non
+Comptabilité;confirmé;Bac;27;7.0;32600.0;5;1;22.5;1;7;voiture;non
+Informatique;junior;Master;46;5.8;29100.0;4;3;12.9;3;1;vélo;non
+Informatique;manager;Bac;39;6.8;64700.0;3;4;15.4;1;8;voiture;non
+Informatique;junior;Licence;40;13.9;36700.0;3;2;30.2;0;4;voiture;non
+Logistique;senior;Master;26;4.9;49900.0;2;0;8.7;0;4;transports en commun;non
+Informatique;manager;Master;38;11.0;57700.0;2;1;6.7;1;5;voiture;non
+Informatique;manager;Licence;30;1.7;66400.0;5;0;45.9;4;1;transports en commun;non
+Production;junior;Master;26;4.7;28300.0;3;0;12.8;0;24;voiture;oui
+Marketing;senior;Licence;49;18.6;49800.0;4;0;2.9;4;6;voiture;non
+Production;senior;Bac;32;10.5;51800.0;5;0;8.9;0;24;voiture;non
+Ressources humaines;junior;Master;38;10.1;27200.0;3;3;4.3;3;5;vélo;non
+Ressources humaines;senior;Master;37;9.4;37600.0;4;0;39.0;3;7;à pied;oui
+Production;junior;Master;42;9.9;26700.0;4;3;24.9;0;5;transports en commun;non
+Logistique;junior;Master;37;5.8;25800.0;3;1;61.8;0;16;voiture;oui
+Production;confirmé;Master;51;8.0;38200.0;3;2;13.7;0;3;transports en commun;non
+Logistique;senior;Doctorat;25;3.4;39500.0;3;1;16.5;0;10;voiture;oui
+Logistique;senior;Master;46;4.3;51200.0;2;2;26.2;1;2;voiture;non
+Comptabilité;confirmé;Bac;32;5.0;31800.0;2;3;22.0;1;8;vélo;oui
+Ressources humaines;junior;Bac;32;5.1;26500.0;3;1;4.1;1;13;à pied;non
+Production;confirmé;Master;41;3.5;44500.0;2;1;12.7;0;8;voiture;non
+Logistique;confirmé;Master;43;1.2;38400.0;4;0;8.8;0;8;voiture;non
+Production;confirmé;Master;28;3.5;33500.0;3;1;9.0;0;6;à pied;non
+Marketing;confirmé;Master;37;3.7;36700.0;3;2;23.6;1;2;voiture;oui
+Production;junior;Licence;36;5.6;30200.0;3;0;12.5;0;5;voiture;non
+Comptabilité;confirmé;Licence;30;7.3;33500.0;5;1;26.7;3;22;voiture;non
+Comptabilité;confirmé;Bac;46;2.2;39000.0;3;0;80.6;1;2;voiture;oui
+Ressources humaines;confirmé;Bac;33;10.3;32700.0;2;2;29.3;4;2;transports en commun;non
+Comptabilité;confirmé;Licence;43;2.5;35900.0;2;1;18.1;1;9;vélo;non
+Comptabilité;junior;Master;41;2.1;25800.0;3;1;31.5;1;15;voiture;non
+Ressources humaines;confirmé;Bac;45;12.2;40000.0;3;1;29.4;1;24;voiture;non
+Comptabilité;junior;Master;52;6.4;24700.0;4;3;8.5;0;5;vélo;non
+Production;confirmé;Master;48;4.6;30200.0;3;2;13.1;0;14;voiture;oui
+Logistique;senior;Licence;52;5.6;48200.0;4;0;26.8;1;8;transports en commun;non
+Logistique;junior;Licence;22;2.0;31600.0;5;3;9.4;0;24;transports en commun;non
+Production;junior;Licence;39;8.8;22700.0;2;3;11.6;0;2;vélo;oui
+Logistique;confirmé;Licence;39;16.1;33900.0;5;2;42.6;0;6;transports en commun;non
+Informatique;senior;Licence;41;5.3;50600.0;4;1;17.1;2;4;voiture;non
+Logistique;junior;Licence;41;3.8;26200.0;3;2;13.2;0;3;voiture;non
+Production;junior;Doctorat;34;12.2;29800.0;3;3;15.6;0;2;voiture;non
+Production;junior;Licence;43;11.1;26900.0;3;1;6.0;0;6;transports en commun;non
+Comptabilité;confirmé;Master;53;0.8;36200.0;4;0;4.5;4;5;voiture;oui
+Comptabilité;junior;Master;36;13.6;25500.0;4;1;37.1;1;5;à pied;non
+Marketing;confirmé;Master;32;2.0;34500.0;3;7;39.6;2;4;transports en commun;non
+Informatique;confirmé;Licence;39;7.0;43500.0;4;1;8.3;0;9;voiture;non
+Informatique;junior;Licence;34;3.8;32500.0;5;1;19.4;0;13;transports en commun;non
+Production;junior;Doctorat;22;2.0;25300.0;2;0;31.3;0;10;voiture;oui
+Logistique;confirmé;Licence;35;10.2;40300.0;3;2;11.0;1;1;vélo;non
+Informatique;junior;Master;25;5.0;34400.0;3;3;15.4;3;6;vélo;non
+Comptabilité;senior;Master;44;8.8;46200.0;3;1;11.7;0;6;voiture;non
+Logistique;confirmé;Licence;36;10.3;33900.0;4;0;57.8;1;4;transports en commun;non
+Comptabilité;manager;Bac;22;2.0;60100.0;2;2;30.2;2;2;voiture;non
+Informatique;junior;Licence;30;6.8;27600.0;5;0;8.4;4;16;voiture;non
+Marketing;junior;Bac;46;2.1;28700.0;4;1;15.5;3;8;voiture;oui
+Production;confirmé;Bac;40;4.1;34600.0;5;1;18.6;0;6;voiture;non
+Ressources humaines;manager;Master;29;6.2;67100.0;2;1;1.8;4;2;voiture;non
+Ressources humaines;confirmé;Bac;36;1.3;30300.0;4;2;23.6;2;2;transports en commun;oui
+Comptabilité;junior;Licence;38;14.5;25000.0;5;3;5.5;3;8;voiture;non
+Production;confirmé;Bac;39;3.3;32300.0;3;2;25.3;0;6;transports en commun;oui
+Informatique;junior;Bac;51;2.5;36300.0;4;0;14.3;1;7;voiture;non
+Informatique;confirmé;Doctorat;45;5.5;46400.0;2;0;18.5;1;12;voiture;non
+Comptabilité;junior;Licence;22;2.0;28600.0;3;0;57.5;4;16;transports en commun;oui
+Informatique;senior;Licence;50;10.8;48200.0;3;2;7.5;4;29;voiture;non
+Informatique;confirmé;Licence;45;1.3;43800.0;2;0;13.9;3;2;transports en commun;non
+Marketing;junior;Master;47;5.1;28200.0;3;3;11.7;3;3;voiture;non
+Logistique;senior;Master;31;4.0;46100.0;2;1;9.6;1;11;voiture;non
+Production;senior;Licence;36;4.4;47100.0;3;1;30.4;0;4;voiture;oui
+Ressources humaines;confirmé;Master;39;10.0;46400.0;3;0;20.9;2;8;voiture;non
+Production;junior;Bac;59;4.2;25100.0;4;1;37.5;0;18;voiture;oui
+Comptabilité;junior;Doctorat;28;8.0;27200.0;3;1;2.5;4;15;transports en commun;non
+Production;junior;Licence;34;0.5;26500.0;3;0;35.5;0;8;à pied;oui
+Logistique;confirmé;Master;32;9.4;32000.0;4;1;17.2;1;4;transports en commun;non
+Ressources humaines;junior;Bac;33;13.0;29300.0;4;3;9.6;1;4;voiture;non
+Comptabilité;senior;Master;36;15.5;49500.0;3;3;15.1;3;5;vélo;non
+Logistique;senior;Bac;33;7.5;46500.0;2;2;1.8;0;8;transports en commun;non
+Logistique;confirmé;Master;25;1.1;37200.0;5;2;8.8;1;20;voiture;non
+Comptabilité;manager;Licence;44;11.8;61700.0;4;3;26.9;2;1;voiture;non
+Marketing;junior;Bac;49;12.3;31400.0;2;3;16.7;3;8;voiture;non
+Comptabilité;senior;Master;31;6.1;42500.0;4;2;4.5;4;15;voiture;non
+Logistique;manager;Master;49;1.0;57100.0;5;1;26.3;0;1;voiture;oui
+Logistique;junior;Doctorat;44;7.7;32900.0;5;0;24.4;1;2;voiture;non
+Informatique;senior;Master;47;8.8;57400.0;3;2;25.3;1;13;transports en commun;non
+Informatique;junior;Master;48;5.0;23800.0;3;3;5.1;1;5;transports en commun;non
+Marketing;manager;Master;43;5.0;62000.0;2;1;6.8;0;6;à pied;non
+Comptabilité;junior;Bac;30;5.1;24200.0;3;3;8.8;2;3;transports en commun;non
+Comptabilité;confirmé;Bac;25;1.1;33200.0;4;2;15.1;1;10;voiture;oui
+Production;junior;Master;41;3.7;27900.0;3;1;7.4;0;18;voiture;non
+Production;confirmé;Doctorat;22;2.0;38900.0;1;2;7.3;0;14;voiture;oui
+Logistique;senior;Master;36;3.0;45600.0;5;0;45.6;1;18;voiture;oui
+Logistique;junior;Licence;23;1.1;27800.0;4;3;25.4;0;5;transports en commun;non
+Logistique;confirmé;Licence;50;1.4;36400.0;3;2;11.9;0;4;voiture;oui
+Production;manager;Bac;36;3.4;63000.0;3;4;4.7;0;8;transports en commun;non
+Ressources humaines;junior;Master;52;8.9;28800.0;4;1;17.6;0;2;voiture;non
+Comptabilité;confirmé;Bac;33;1.0;42300.0;4;1;18.7;0;6;voiture;non
+Production;senior;Master;28;6.3;45200.0;3;2;5.3;0;6;transports en commun;non
+Informatique;confirmé;Licence;41;16.6;42300.0;5;0;12.3;3;35;voiture;non
+Production;junior;Master;22;2.0;27500.0;3;1;11.2;0;6;voiture;oui
+Logistique;junior;Master;42;3.0;34100.0;2;3;15.3;0;8;voiture;non
+Marketing;confirmé;Licence;47;16.2;36400.0;4;1;32.0;0;5;transports en commun;non
+Marketing;confirmé;Master;29;3.0;37500.0;3;1;2.7;4;6;transports en commun;non
+Comptabilité;junior;Master;22;2.0;27100.0;2;1;30.6;1;5;vélo;oui
+Comptabilité;confirmé;Bac;35;1.8;29900.0;2;2;17.4;3;3;voiture;oui
+Comptabilité;confirmé;Licence;47;9.7;41900.0;3;2;7.7;3;8;voiture;non
+Logistique;junior;Doctorat;32;0.6;24400.0;3;3;19.4;0;10;à pied;oui
+Ressources humaines;junior;Bac;57;6.2;32800.0;4;1;4.8;0;16;transports en commun;oui
+Informatique;confirmé;Master;22;2.0;32200.0;4;1;30.0;0;11;voiture;oui
+Informatique;manager;Master;47;4.1;73700.0;3;2;1.7;3;13;transports en commun;non
+Ressources humaines;senior;Master;48;0.7;49200.0;3;2;26.5;4;8;voiture;oui
+Informatique;senior;Licence;27;1.4;49200.0;4;2;29.4;2;6;transports en commun;non
+Marketing;junior;Licence;31;3.2;29200.0;2;2;13.9;2;5;à pied;non
+Production;senior;Bac;44;6.9;39900.0;4;4;20.7;0;14;voiture;oui
+Comptabilité;junior;Bac;47;6.5;29000.0;3;0;31.0;2;7;voiture;non
+Informatique;junior;Master;43;3.4;27000.0;1;1;51.5;1;4;voiture;oui
+Ressources humaines;junior;Master;42;7.6;24900.0;3;2;11.7;3;8;transports en commun;non
+Production;manager;Master;23;3.0;63900.0;4;1;34.1;0;2;voiture;non
+Production;junior;Master;24;3.1;24800.0;4;3;5.0;0;15;transports en commun;oui
+Comptabilité;manager;Bac;37;0.3;60200.0;4;0;33.3;1;15;vélo;oui
+Production;junior;Doctorat;35;5.4;26300.0;4;2;38.1;0;10;voiture;non
+Production;junior;Bac;25;4.4;32800.0;3;0;27.5;0;14;transports en commun;non
+Production;confirmé;Master;22;2.0;33900.0;4;1;24.5;0;9;voiture;oui
+Production;junior;Bac;22;2.0;27600.0;4;2;19.7;0;17;transports en commun;oui
+Production;confirmé;Bac;43;7.0;33500.0;3;1;7.9;0;6;transports en commun;non
+Informatique;confirmé;Doctorat;44;6.0;37700.0;3;0;8.2;4;7;voiture;non
+Marketing;junior;Master;27;1.3;28400.0;4;3;16.7;2;11;à pied;non
+Informatique;junior;Licence;27;7.0;29700.0;3;3;13.2;2;5;transports en commun;non
+Comptabilité;junior;Licence;29;2.6;27800.0;3;1;21.6;1;7;voiture;non
+Comptabilité;confirmé;Master;46;4.7;32600.0;4;1;21.9;1;5;transports en commun;oui
+Marketing;senior;Licence;36;11.7;44900.0;4;3;25.1;4;4;voiture;non
+Ressources humaines;confirmé;Licence;46;11.2;35500.0;3;0;27.5;0;2;voiture;non
+Production;manager;Licence;45;2.4;54000.0;4;2;7.6;0;21;voiture;oui
+Production;senior;Licence;22;2.0;41600.0;5;1;8.6;0;5;voiture;oui
+Comptabilité;confirmé;Master;47;2.9;33400.0;2;0;23.1;2;8;transports en commun;oui
+Production;senior;Master;32;10.4;44500.0;4;1;29.6;0;5;transports en commun;non
+Logistique;senior;Master;52;1.7;43000.0;3;3;9.8;1;2;voiture;oui
+Ressources humaines;confirmé;Licence;39;5.9;40500.0;3;3;2.5;3;5;voiture;non
+Production;confirmé;Bac;46;8.6;36500.0;2;2;23.1;0;6;transports en commun;non
+Informatique;manager;Licence;46;11.0;58600.0;5;2;24.1;0;16;transports en commun;non
+Informatique;junior;Licence;33;0.4;28500.0;3;2;18.3;3;11;voiture;non
+Logistique;junior;Master;42;3.1;28100.0;4;2;4.4;0;13;voiture;non
+Informatique;confirmé;Master;46;2.7;37500.0;4;1;16.3;1;5;transports en commun;non
+Production;senior;Master;33;13.0;46600.0;4;2;11.8;0;3;voiture;non
+Comptabilité;confirmé;Bac;34;14.0;38700.0;3;0;30.4;1;6;voiture;non
+Informatique;senior;Bac;42;8.9;58900.0;4;2;2.3;1;15;voiture;non
+Comptabilité;junior;Master;44;9.9;28100.0;3;2;6.3;2;4;voiture;non
+Marketing;junior;Licence;50;6.0;30300.0;4;2;54.9;4;1;transports en commun;non
+Comptabilité;senior;Master;40;12.8;39200.0;3;1;23.7;4;16;voiture;non
+Production;junior;Licence;42;18.7;25400.0;3;1;57.2;0;2;voiture;non
+Production;junior;Licence;39;3.5;25300.0;5;3;7.8;0;9;à pied;non
+Production;senior;Bac;22;2.0;51400.0;2;2;42.0;0;5;vélo;oui
+Production;junior;Licence;39;2.0;28400.0;4;0;20.1;0;3;voiture;oui
+Marketing;confirmé;Master;41;6.6;35400.0;4;3;67.6;0;8;à pied;non
+Production;manager;Licence;51;3.0;66300.0;3;0;10.9;0;4;vélo;non
+Ressources humaines;confirmé;Licence;40;13.5;35000.0;2;3;13.5;2;8;voiture;non
+Ressources humaines;senior;Licence;26;6.0;51800.0;3;1;7.1;1;1;transports en commun;non
+Comptabilité;senior;Bac;26;6.0;48500.0;4;1;6.4;0;18;transports en commun;non
+Ressources humaines;confirmé;Bac;34;10.5;38800.0;4;2;18.1;4;1;voiture;non
+Marketing;junior;Master;35;2.9;27300.0;5;0;7.3;2;8;transports en commun;oui
+Ressources humaines;confirmé;Master;29;7.9;30400.0;2;0;20.9;1;5;voiture;non
+Comptabilité;senior;Bac;29;4.1;40900.0;3;1;18.7;0;2;transports en commun;oui
+Production;confirmé;Bac;30;6.0;27600.0;4;1;19.3;0;8;voiture;oui
+Informatique;confirmé;Bac;42;2.4;39100.0;4;0;17.7;2;10;voiture;non
+Production;junior;Master;58;2.9;29000.0;4;3;3.1;0;12;voiture;non
+Marketing;senior;Licence;41;0.9;44900.0;4;2;36.0;4;13;transports en commun;oui
+Production;manager;Master;46;26.0;56100.0;4;4;7.1;0;9;voiture;non
+Production;senior;Bac;32;1.4;46200.0;4;2;13.4;0;3;voiture;non
+Informatique;senior;Doctorat;40;10.7;55000.0;4;2;24.7;4;9;vélo;non
+Comptabilité;junior;Master;45;5.5;23700.0;2;1;12.9;4;9;voiture;oui
+Logistique;senior;Licence;29;5.4;49800.0;3;0;30.6;1;12;voiture;non
+Production;junior;Master;30;7.4;31800.0;3;2;8.9;0;22;voiture;non
+Production;manager;Bac;38;7.1;52500.0;3;1;10.5;0;12;voiture;oui
+Ressources humaines;junior;Doctorat;47;2.3;27000.0;3;1;2.0;1;14;voiture;oui
+Marketing;confirmé;Master;36;2.0;31400.0;2;1;14.8;3;24;vélo;oui
+Informatique;senior;Bac;41;6.3;57400.0;4;2;40.0;1;6;transports en commun;non
+Marketing;confirmé;Doctorat;44;2.5;35200.0;4;0;39.0;3;7;transports en commun;oui
+Comptabilité;confirmé;Licence;37;14.6;38500.0;1;0;25.9;0;2;voiture;non
+Production;junior;Master;27;7.0;30200.0;4;2;2.5;0;16;voiture;non
+Production;confirmé;Master;45;7.4;36800.0;3;1;26.2;0;5;transports en commun;non
+Production;senior;Doctorat;25;4.9;50600.0;2;4;28.6;0;9;voiture;non
+Informatique;junior;Licence;23;2.1;35100.0;5;1;20.6;0;15;voiture;non
+Informatique;confirmé;Licence;36;5.4;34700.0;2;4;6.1;2;5;voiture;non
+Ressources humaines;junior;Master;35;7.5;28600.0;5;0;31.5;3;13;voiture;non
+Production;manager;Licence;48;12.0;64700.0;3;4;12.6;0;14;voiture;non
+Informatique;confirmé;Master;36;5.9;35900.0;3;1;10.7;4;18;voiture;non
+Informatique;senior;Master;29;5.3;54500.0;2;1;19.3;1;8;voiture;non
+Production;junior;Master;42;9.9;26700.0;4;3;24.9;0;5;transports en commun;non
+Marketing;manager;Master;23;3.0;53700.0;2;1;53.9;1;11;voiture;oui
+Informatique;confirmé;Bac;44;2.7;41800.0;2;2;23.5;1;8;à pied;oui
+Production;junior;Licence;33;12.8;27600.0;5;2;8.0;0;11;transports en commun;non
+Logistique;junior;Master;48;5.5;28000.0;2;2;6.6;1;8;voiture;non
+Production;junior;Bac;49;3.5;30100.0;5;0;27.4;0;13;voiture;non
+Informatique;senior;Master;22;2.0;52300.0;4;2;12.8;3;1;voiture;non
+Comptabilité;junior;Master;41;3.8;30600.0;3;0;1.1;2;4;voiture;non
+Informatique;senior;Master;24;3.4;51300.0;4;4;7.6;1;12;voiture;non
+Production;confirmé;Licence;28;7.2;36200.0;3;2;23.2;0;3;transports en commun;non
+Logistique;confirmé;Bac;33;0.7;38000.0;4;0;15.5;0;4;transports en commun;non
+Informatique;junior;Master;44;5.6;36900.0;4;3;17.9;2;4;voiture;non
+Informatique;senior;Master;23;2.5;50300.0;4;0;20.3;3;1;vélo;non
+Production;confirmé;Master;22;2.0;40200.0;3;2;18.6;0;11;vélo;non
+Informatique;confirmé;Licence;55;4.2;40600.0;4;1;29.9;3;4;voiture;non
+Logistique;confirmé;Master;22;2.0;38700.0;3;1;9.3;1;4;à pied;non
+Production;senior;Doctorat;41;4.0;41600.0;4;2;4.8;0;7;voiture;oui
+Informatique;confirmé;Bac;52;1.6;38800.0;3;0;26.2;2;2;transports en commun;oui
+Informatique;confirmé;Master;46;5.2;36600.0;4;1;5.8;2;7;à pied;non
+Production;senior;Licence;22;2.0;45500.0;4;1;25.9;0;11;voiture;oui
+Logistique;senior;Bac;29;9.0;39100.0;3;0;11.5;0;11;transports en commun;oui
+Comptabilité;junior;Master;44;0.5;30900.0;4;4;31.1;1;4;voiture;oui
+Comptabilité;manager;Master;23;0.9;57100.0;3;1;28.1;3;13;voiture;oui
+Production;junior;Master;34;6.8;27200.0;4;4;11.0;0;6;à pied;non
+Logistique;junior;Licence;41;2.6;25100.0;4;5;23.6;0;4;à pied;oui
+Logistique;confirmé;Master;23;3.0;33700.0;4;4;13.5;0;17;à pied;oui
+Marketing;senior;Master;35;3.5;47900.0;2;0;1.5;4;2;transports en commun;non
+Informatique;confirmé;Licence;33;13.0;34700.0;3;1;10.0;2;7;à pied;non
+Logistique;senior;Licence;53;12.8;44900.0;4;0;17.9;1;11;voiture;non
+Logistique;junior;Licence;43;5.7;25600.0;2;1;30.4;0;2;voiture;oui
+Ressources humaines;confirmé;Bac;38;9.6;31900.0;4;3;24.2;4;11;voiture;non
+Ressources humaines;junior;Licence;38;5.9;32600.0;4;4;15.6;0;11;voiture;non
+Informatique;junior;Bac;32;1.4;32200.0;4;2;8.3;4;2;vélo;non
+Comptabilité;confirmé;Licence;28;8.0;36600.0;4;2;17.5;4;12;voiture;non
+Logistique;junior;Master;44;8.8;28900.0;2;1;5.7;1;12;voiture;non
+Ressources humaines;confirmé;Licence;30;8.5;33900.0;3;0;26.9;4;1;vélo;non
+Marketing;junior;Bac;29;2.7;26400.0;4;0;23.2;0;3;vélo;oui
+Marketing;junior;Master;39;3.7;31600.0;3;0;30.0;4;1;transports en commun;non
+Ressources humaines;junior;Bac;31;4.1;27700.0;4;0;8.1;3;3;voiture;non
+Comptabilité;manager;Licence;46;11.0;49500.0;2;3;21.4;1;4;voiture;oui
+Logistique;junior;Licence;42;8.1;27300.0;3;3;4.9;1;5;voiture;non
+Production;junior;Bac;49;8.0;32000.0;3;0;14.2;0;9;à pied;non
+Comptabilité;senior;Licence;47;8.8;40200.0;4;0;5.2;3;11;à pied;non
+Ressources humaines;confirmé;Bac;34;1.7;40200.0;4;0;9.6;0;4;transports en commun;non
+Ressources humaines;confirmé;Doctorat;45;1.9;38400.0;4;2;3.2;1;3;voiture;non
+Production;manager;Doctorat;45;11.2;58700.0;3;1;21.0;0;14;voiture;non
+Production;junior;Bac;37;3.8;29700.0;2;2;12.2;0;2;transports en commun;non
+Informatique;manager;Licence;38;3.8;75800.0;2;0;36.9;0;7;à pied;non
+Production;senior;Licence;40;4.6;52400.0;5;1;6.7;0;4;voiture;non
+Informatique;confirmé;Bac;42;1.3;45300.0;3;1;28.8;3;1;voiture;non
+Ressources humaines;senior;Master;25;2.1;49500.0;4;4;26.7;0;4;transports en commun;non
+Production;junior;Doctorat;38;18.0;27100.0;3;2;17.8;0;8;voiture;non
+Comptabilité;junior;Licence;45;3.6;27300.0;3;2;9.1;4;8;voiture;non
+Logistique;manager;Master;44;7.7;70000.0;3;3;9.9;1;9;transports en commun;non
+Informatique;junior;Master;31;1.9;33600.0;3;1;13.6;4;7;transports en commun;non
+Logistique;junior;Doctorat;36;6.6;30000.0;4;1;42.8;0;5;voiture;non
+Logistique;confirmé;Bac;41;3.7;42700.0;4;2;22.7;1;2;transports en commun;non
+Marketing;confirmé;Bac;40;8.3;32100.0;2;1;12.3;2;3;à pied;oui
+Production;confirmé;Licence;60;4.0;32500.0;2;0;1.9;0;5;transports en commun;non
+Logistique;confirmé;Bac;29;1.9;39600.0;3;2;18.0;1;6;transports en commun;non
+Production;manager;Licence;31;7.9;56500.0;4;1;5.6;0;3;voiture;non
+Logistique;junior;Doctorat;24;4.0;29900.0;3;1;9.2;0;4;transports en commun;non
+Informatique;junior;Doctorat;35;0.7;36200.0;3;3;12.6;2;14;voiture;non
+Marketing;junior;Bac;36;6.2;24700.0;3;3;27.0;3;8;voiture;non
+Production;senior;Bac;49;4.0;53100.0;3;2;8.4;0;3;transports en commun;non
+Production;junior;Licence;26;6.0;26500.0;3;1;7.8;0;13;à pied;non
+Ressources humaines;confirmé;Doctorat;38;2.7;34900.0;3;0;38.7;0;5;transports en commun;oui
+Production;manager;Bac;36;3.4;63000.0;3;4;4.7;0;8;transports en commun;non
+Ressources humaines;junior;Licence;36;5.7;27900.0;2;4;2.4;2;20;à pied;non
+Logistique;junior;Master;41;4.7;25800.0;4;2;9.4;0;17;voiture;oui
+Logistique;manager;Licence;29;6.7;56100.0;5;1;13.5;1;12;transports en commun;non
+Comptabilité;confirmé;Master;25;5.0;31400.0;2;0;60.8;3;10;à pied;oui
+Production;confirmé;Master;38;6.4;37800.0;1;1;20.8;0;9;voiture;non
+Logistique;confirmé;Master;36;5.6;41600.0;2;2;14.2;1;13;vélo;non
+Marketing;confirmé;Master;37;7.6;45100.0;2;3;12.9;4;22;voiture;non
+Comptabilité;junior;Licence;22;2.0;27500.0;4;2;36.1;3;14;voiture;oui
+Ressources humaines;senior;Bac;41;5.9;42800.0;3;3;9.5;2;8;transports en commun;non
+Marketing;confirmé;Licence;46;6.0;46100.0;3;2;30.9;0;8;transports en commun;non
+Logistique;junior;Licence;33;5.8;24900.0;3;0;27.2;1;5;voiture;oui
+Logistique;junior;Doctorat;43;3.8;29500.0;3;2;27.8;0;4;voiture;non
+Marketing;senior;Master;37;2.8;44200.0;3;2;38.0;3;14;voiture;oui
+Informatique;confirmé;Master;61;1.5;47300.0;5;2;8.1;2;17;transports en commun;non
+Comptabilité;junior;Bac;30;2.5;31000.0;3;1;25.5;2;21;transports en commun;oui
+Informatique;senior;Bac;42;5.2;44500.0;2;4;15.9;1;12;transports en commun;non
+Logistique;senior;Licence;30;1.5;52400.0;4;3;14.3;1;12;transports en commun;oui
+Production;senior;Licence;33;3.5;43700.0;3;2;6.4;0;9;à pied;non
+Informatique;manager;Licence;38;6.8;75000.0;3;1;13.4;3;8;transports en commun;non
+Logistique;confirmé;Master;29;9.0;39500.0;4;2;55.4;1;2;voiture;non
+Production;junior;Licence;43;2.1;29100.0;2;1;17.1;0;2;voiture;oui
+Production;confirmé;Master;47;0.5;32400.0;3;0;19.8;0;6;voiture;oui
+Logistique;confirmé;Master;34;7.3;35600.0;3;1;12.9;1;1;transports en commun;non
+Marketing;confirmé;Bac;29;3.7;34100.0;2;0;16.2;2;10;à pied;oui
+Logistique;confirmé;Bac;28;3.2;36700.0;4;2;6.2;1;1;voiture;non
+Ressources humaines;confirmé;Master;44;1.5;41000.0;3;3;13.8;2;14;vélo;oui
+Ressources humaines;confirmé;Doctorat;34;3.9;34400.0;4;1;13.6;1;11;voiture;non
+Logistique;junior;Master;39;5.9;28700.0;3;0;8.5;0;9;voiture;non
+Production;manager;Licence;39;3.9;53200.0;3;1;13.4;0;2;voiture;non
+Informatique;senior;Licence;36;2.8;47400.0;3;2;9.9;0;9;voiture;non
+Informatique;senior;Licence;31;11.0;68500.0;3;3;7.1;0;6;voiture;non
+Ressources humaines;confirmé;Licence;46;10.3;40300.0;2;0;34.6;3;1;voiture;non
+Comptabilité;senior;Bac;42;4.1;39900.0;3;0;10.9;4;2;à pied;non
+Logistique;senior;Licence;28;7.0;53100.0;3;1;11.5;1;7;voiture;non
+Marketing;junior;Bac;43;11.0;28600.0;3;3;29.9;0;0;transports en commun;non
+Marketing;senior;Master;39;3.3;49700.0;2;2;2.3;3;9;à pied;non
+Production;confirmé;Licence;22;1.9;31600.0;3;5;15.8;0;9;transports en commun;oui
+Marketing;senior;Master;36;4.5;36500.0;2;2;26.3;2;5;voiture;oui
+Production;junior;Doctorat;27;1.4;28600.0;5;2;10.8;0;3;transports en commun;non
+Logistique;junior;Master;42;4.8;33300.0;4;1;12.0;1;3;transports en commun;non
+Logistique;confirmé;Licence;25;5.0;33500.0;4;2;43.5;1;10;voiture;oui
+Comptabilité;confirmé;Licence;45;13.5;40000.0;2;1;6.4;2;15;transports en commun;non
+Production;junior;Licence;47;1.9;24100.0;3;0;30.4;0;14;voiture;oui
+Production;senior;Licence;45;9.1;42500.0;4;1;7.5;0;12;voiture;non
+Marketing;manager;Licence;28;0.6;64300.0;3;1;22.2;2;3;transports en commun;non
+Logistique;confirmé;Licence;37;1.1;39200.0;4;2;2.7;1;4;voiture;non
+Ressources humaines;manager;Master;42;5.0;66600.0;4;2;9.0;3;5;vélo;non
+Logistique;junior;Doctorat;31;2.9;27600.0;2;3;11.4;1;4;vélo;non
+Ressources humaines;junior;Master;33;5.3;26500.0;4;1;12.8;4;4;à pied;non
+Production;confirmé;Master;22;2.0;36800.0;5;1;8.1;0;20;transports en commun;non
+Ressources humaines;manager;Bac;38;8.6;57400.0;3;2;10.2;0;5;voiture;non
+Logistique;senior;Licence;30;6.0;50100.0;3;3;35.2;1;12;vélo;non
+Marketing;manager;Bac;38;12.9;65000.0;3;3;10.7;3;8;voiture;non
+Ressources humaines;junior;Bac;24;0.1;28800.0;3;1;17.7;4;11;voiture;oui
+Informatique;confirmé;Doctorat;40;5.0;35900.0;3;0;13.9;2;11;voiture;non
+Marketing;confirmé;Doctorat;52;12.9;32300.0;4;1;9.3;2;3;voiture;non
+Informatique;manager;Master;37;1.8;65200.0;1;0;18.5;3;12;vélo;non
+Marketing;junior;Bac;33;13.0;25300.0;3;0;28.9;0;25;voiture;non
+Informatique;confirmé;Licence;22;2.0;36600.0;2;1;47.4;1;2;transports en commun;oui
+Marketing;manager;Doctorat;57;7.1;56300.0;5;2;7.3;0;9;voiture;non
+Production;confirmé;Master;31;5.1;42400.0;2;0;10.3;0;21;voiture;non
+Informatique;junior;Master;33;8.2;25600.0;2;0;20.2;3;10;transports en commun;non
+Logistique;junior;Master;22;2.0;26200.0;2;2;22.0;1;6;voiture;oui
+Ressources humaines;senior;Doctorat;43;6.2;45100.0;1;3;22.6;1;3;transports en commun;non
+Informatique;junior;Master;33;0.7;31600.0;3;4;13.3;1;2;voiture;non
+Informatique;confirmé;Licence;22;2.0;40600.0;5;0;13.2;3;1;voiture;non
+Informatique;confirmé;Licence;23;3.0;41600.0;4;1;12.4;0;3;voiture;non
+Informatique;junior;Master;31;8.7;29000.0;4;0;4.5;0;15;voiture;non
+Logistique;senior;Bac;31;8.4;47000.0;4;2;36.1;1;7;voiture;non
+Informatique;junior;Licence;46;16.7;29300.0;4;2;6.1;0;7;transports en commun;non
+Production;junior;Master;36;11.6;25300.0;3;0;17.3;0;4;voiture;non
+Logistique;confirmé;Licence;30;3.1;37200.0;4;2;6.1;0;10;voiture;non
+Logistique;confirmé;Bac;43;2.9;32300.0;2;2;8.9;0;2;voiture;oui
+Informatique;junior;Bac;44;6.8;25500.0;4;3;21.3;0;8;voiture;non
+Informatique;confirmé;Master;35;8.5;42000.0;3;1;7.3;0;2;vélo;non
+Informatique;senior;Master;35;15.0;49300.0;4;1;21.8;1;2;à pied;non
+Production;junior;Master;41;2.0;25800.0;3;0;22.4;0;3;voiture;oui
+Informatique;junior;Licence;32;8.6;28600.0;3;2;52.4;4;3;voiture;non
+Marketing;junior;Bac;25;5.0;23900.0;3;2;17.6;0;7;transports en commun;oui
+Marketing;senior;Bac;42;2.7;44900.0;2;0;14.8;0;4;transports en commun;non
+Comptabilité;confirmé;Licence;36;11.4;30800.0;2;2;8.2;1;5;transports en commun;non
+Production;junior;Master;40;9.9;30800.0;3;4;18.2;0;5;voiture;non
+Informatique;junior;Bac;40;17.4;34000.0;5;3;13.9;1;12;vélo;non
+Production;junior;Master;36;3.0;29500.0;2;1;11.8;0;7;voiture;non
+Marketing;confirmé;Bac;39;2.4;35900.0;3;1;10.6;2;2;transports en commun;non
+Production;junior;Master;40;7.4;32500.0;4;4;22.4;0;5;à pied;non
+Production;senior;Licence;39;5.6;52300.0;3;2;24.7;0;1;transports en commun;non
+Informatique;manager;Licence;42;1.9;61900.0;2;3;27.2;2;12;voiture;non
+Informatique;senior;Master;46;4.9;51100.0;3;1;13.6;1;10;transports en commun;non
+Logistique;confirmé;Doctorat;34;8.6;36300.0;1;1;14.4;0;7;transports en commun;non
+Informatique;junior;Master;41;3.2;30200.0;3;1;30.5;4;1;transports en commun;non
+Marketing;manager;Licence;41;7.0;65600.0;4;1;8.3;0;8;transports en commun;non
+Informatique;confirmé;Bac;36;2.1;46400.0;3;2;35.8;1;7;transports en commun;non
+Logistique;confirmé;Licence;37;11.1;35000.0;1;2;17.4;0;6;voiture;non
+Informatique;junior;Master;36;4.0;27900.0;3;1;25.9;0;17;vélo;oui
+Marketing;confirmé;Licence;22;2.0;39900.0;4;0;2.7;3;18;à pied;non
+Ressources humaines;senior;Licence;40;2.5;45900.0;3;0;35.4;4;8;voiture;non
+Logistique;manager;Licence;47;5.3;56100.0;4;2;19.7;1;3;transports en commun;non
+Marketing;senior;Licence;35;8.4;52000.0;4;0;10.2;3;7;voiture;non
+Marketing;junior;Bac;22;2.0;29100.0;4;0;11.5;0;2;voiture;oui
+Logistique;junior;Doctorat;48;12.2;28600.0;3;2;2.2;0;12;voiture;non
+Informatique;confirmé;Licence;29;0.9;43600.0;4;1;21.7;2;11;voiture;non
+Informatique;manager;Bac;41;6.9;68700.0;3;3;29.7;0;6;voiture;non
+Ressources humaines;manager;Licence;49;4.4;59300.0;3;0;25.4;0;2;voiture;non
+Informatique;junior;Doctorat;45;1.6;29700.0;3;2;19.4;2;9;vélo;non
+Production;junior;Licence;29;9.0;36500.0;3;0;58.8;0;9;voiture;non
+Production;confirmé;Licence;42;3.1;35300.0;3;0;35.2;0;1;transports en commun;oui
+Ressources humaines;confirmé;Doctorat;31;4.7;36600.0;2;0;45.4;4;24;transports en commun;oui
+Informatique;confirmé;Master;34;4.0;43300.0;3;1;18.6;3;2;voiture;non
+Production;confirmé;Licence;35;7.5;36400.0;3;0;8.9;0;6;transports en commun;non
+Production;junior;Bac;47;5.5;31100.0;5;1;40.0;0;16;transports en commun;non
+Informatique;manager;Licence;43;9.5;64200.0;2;2;33.4;1;15;voiture;non
+Production;senior;Licence;47;23.8;50100.0;3;0;19.9;0;15;transports en commun;non
+Informatique;junior;Master;37;10.3;34400.0;4;3;5.9;1;13;à pied;non
+Informatique;junior;Master;32;3.6;32100.0;3;1;33.3;0;4;transports en commun;non
+Informatique;junior;Master;32;5.0;31200.0;2;2;24.7;2;30;vélo;oui
+Production;manager;Master;35;2.7;65200.0;3;3;29.6;0;10;transports en commun;non
+Marketing;confirmé;Bac;31;11.0;37900.0;2;0;35.0;0;5;voiture;non
+Informatique;confirmé;Bac;52;0.8;39400.0;2;2;4.2;0;9;transports en commun;non
+Marketing;junior;Licence;40;2.8;24500.0;4;2;21.8;3;12;voiture;oui
+Informatique;confirmé;Master;27;1.9;35500.0;3;3;6.1;3;11;transports en commun;oui
+Logistique;confirmé;Bac;33;7.2;35300.0;3;1;12.4;1;2;transports en commun;non
+Informatique;manager;Master;29;9.0;60700.0;3;1;32.9;1;2;voiture;non
+Informatique;junior;Master;30;10.0;29500.0;3;2;8.4;0;12;transports en commun;non
+Marketing;junior;Master;42;7.9;27400.0;3;1;17.5;2;1;transports en commun;non
+Informatique;confirmé;Master;44;10.5;41400.0;4;2;18.7;4;9;transports en commun;non
+Production;confirmé;Master;41;7.8;40200.0;4;0;20.5;0;16;voiture;non
+Production;confirmé;Licence;49;2.1;36500.0;4;3;12.6;0;6;transports en commun;non
+Informatique;senior;Licence;33;3.8;53300.0;3;3;29.2;3;8;à pied;non
+Marketing;senior;Master;31;4.7;42900.0;5;1;30.6;4;5;transports en commun;non
+Informatique;junior;Doctorat;29;9.0;25800.0;3;1;3.4;0;17;voiture;non
+Marketing;confirmé;Bac;24;1.5;40200.0;4;1;4.3;1;6;transports en commun;non
+Comptabilité;junior;Licence;36;10.0;32100.0;3;2;11.5;3;12;voiture;non
+Logistique;senior;Bac;31;3.4;44800.0;3;1;26.7;1;8;voiture;non
+Ressources humaines;junior;Licence;52;6.5;30400.0;5;1;5.5;0;2;voiture;non
+Informatique;confirmé;Master;33;1.1;38800.0;2;1;11.2;2;5;voiture;oui
+Production;junior;Licence;38;7.7;29500.0;5;2;19.0;0;10;voiture;non
+Comptabilité;confirmé;Master;47;8.6;35100.0;2;1;39.7;1;5;voiture;non
+Ressources humaines;junior;Master;38;6.1;25100.0;3;2;29.7;1;6;transports en commun;non
+Logistique;confirmé;Master;30;0.4;30400.0;3;0;23.2;0;4;transports en commun;oui
+Informatique;manager;Licence;22;2.0;62400.0;2;2;21.3;2;2;voiture;non
+Informatique;manager;Licence;47;10.0;69500.0;2;1;20.0;1;3;voiture;non
+Logistique;junior;Licence;36;0.6;36300.0;1;4;17.8;1;3;transports en commun;oui
+Informatique;confirmé;Bac;42;5.7;39100.0;3;1;10.5;3;11;voiture;non
+Production;confirmé;Master;28;0.4;43100.0;4;3;2.4;0;15;vélo;non
+Marketing;junior;Doctorat;35;2.8;20300.0;3;2;14.3;4;8;voiture;oui
+Comptabilité;confirmé;Bac;32;5.0;31800.0;2;3;22.0;1;8;vélo;oui
+Informatique;confirmé;Master;34;1.9;40100.0;3;2;9.0;3;12;transports en commun;non
+Marketing;junior;Bac;53;1.1;29900.0;2;1;45.1;1;3;voiture;oui
+Production;manager;Bac;48;8.6;64800.0;4;1;30.3;0;17;transports en commun;non
+Ressources humaines;senior;Licence;37;15.6;48000.0;3;0;31.5;2;2;à pied;non
+Ressources humaines;manager;Master;35;2.3;63500.0;4;1;41.3;2;7;voiture;non
+Informatique;confirmé;Bac;22;2.0;37100.0;4;1;9.4;3;6;à pied;non
+Logistique;junior;Licence;25;5.0;28200.0;1;3;8.2;1;10;voiture;oui
+Production;confirmé;Master;26;6.0;47800.0;2;1;14.4;0;10;vélo;non
+Comptabilité;junior;Master;29;3.8;29900.0;3;2;23.5;0;11;voiture;oui
+Logistique;junior;Master;29;4.5;34200.0;4;1;30.4;1;13;transports en commun;non
+Marketing;confirmé;Master;43;1.9;34000.0;3;1;16.6;1;12;vélo;oui
+Logistique;confirmé;Bac;34;7.3;36700.0;3;1;7.9;1;13;vélo;non
+Informatique;junior;Licence;62;8.4;29200.0;3;3;15.2;2;20;voiture;non
+Ressources humaines;senior;Bac;38;0.7;50200.0;5;0;8.5;0;4;transports en commun;non
+Informatique;confirmé;Master;48;5.0;38000.0;2;3;18.2;2;4;transports en commun;non
+Informatique;senior;Bac;45;2.5;48500.0;3;1;22.2;2;1;voiture;non
+Marketing;manager;Master;27;7.0;66300.0;5;1;4.5;2;13;à pied;non
+Informatique;manager;Licence;43;9.5;64200.0;2;2;33.4;1;15;voiture;non
+Informatique;junior;Licence;31;3.2;35700.0;5;1;16.6;1;9;transports en commun;non
+Production;junior;Bac;25;5.0;25900.0;5;1;9.8;0;2;voiture;non
+Logistique;confirmé;Bac;34;9.5;37900.0;5;1;13.9;1;17;vélo;non
+Production;senior;Bac;41;1.1;39800.0;3;2;14.5;0;6;voiture;oui
+Marketing;junior;Licence;50;6.0;30300.0;4;2;54.9;4;1;transports en commun;non
+Production;manager;Master;40;5.3;54700.0;2;0;43.9;0;6;transports en commun;oui
+Production;senior;Licence;30;8.4;56500.0;3;2;50.3;0;16;transports en commun;non
+Informatique;junior;Master;43;5.1;29300.0;4;2;7.6;1;9;voiture;non
+Production;senior;Doctorat;49;7.7;46700.0;3;0;36.1;0;23;voiture;non
+Production;confirmé;Bac;31;9.4;42300.0;4;3;7.5;0;2;voiture;non
+Comptabilité;senior;Licence;31;9.1;42700.0;3;0;3.5;1;8;voiture;non
+Logistique;junior;Master;34;14.0;29100.0;3;0;24.6;0;7;transports en commun;non
+Informatique;manager;Doctorat;40;8.1;66300.0;4;3;29.7;0;11;voiture;non
+Logistique;senior;Master;44;3.1;39800.0;3;1;20.4;0;7;vélo;oui
+Informatique;confirmé;Master;29;2.9;36000.0;3;5;6.6;4;3;voiture;non
+Production;junior;Licence;46;4.7;27100.0;5;1;12.5;0;11;voiture;non
+Comptabilité;senior;Master;22;2.0;41800.0;2;3;24.2;2;10;transports en commun;oui
+Ressources humaines;confirmé;Master;39;3.4;33400.0;3;5;33.0;1;12;transports en commun;non
+Informatique;manager;Master;36;9.9;74800.0;4;4;33.9;4;4;voiture;non
+Logistique;senior;Licence;55;1.5;40100.0;3;1;20.7;0;2;à pied;oui
+Marketing;junior;Doctorat;32;3.6;26000.0;3;0;36.2;1;8;voiture;oui
+Informatique;confirmé;Master;47;5.6;33100.0;3;2;67.5;2;7;voiture;oui
+Comptabilité;junior;Licence;41;11.1;28900.0;4;2;1.0;4;6;voiture;non
+Production;confirmé;Doctorat;30;4.9;28500.0;4;2;25.6;0;5;à pied;oui
+Informatique;junior;Licence;55;8.4;28300.0;4;3;19.1;4;30;transports en commun;non
+Logistique;junior;Licence;35;4.3;31700.0;4;0;6.5;1;11;transports en commun;non
+Marketing;senior;Bac;33;4.9;45100.0;4;1;31.2;0;4;transports en commun;non
+Informatique;senior;Licence;22;2.0;59000.0;3;2;4.8;0;6;vélo;non
+Comptabilité;senior;Licence;37;0.2;49500.0;4;1;5.2;0;2;voiture;oui
+Production;junior;Master;48;3.9;30300.0;4;1;10.6;0;9;voiture;non
+Comptabilité;junior;Licence;46;8.2;29000.0;5;0;12.8;0;2;transports en commun;non
+Ressources humaines;junior;Master;56;16.4;28700.0;4;1;13.9;3;10;vélo;non
+Production;manager;Master;49;7.5;55000.0;3;2;8.7;0;0;à pied;non
+Comptabilité;manager;Doctorat;22;2.0;63900.0;5;2;7.6;0;18;transports en commun;non
+Logistique;confirmé;Bac;28;5.3;38500.0;1;3;9.1;0;10;voiture;oui
+Informatique;confirmé;Master;29;4.9;42400.0;2;2;13.3;1;1;transports en commun;non
+Production;manager;Licence;47;1.7;72300.0;4;2;13.7;0;9;transports en commun;non
+Production;junior;Licence;37;4.7;27300.0;2;1;25.3;0;6;vélo;non
+Production;junior;Master;40;3.0;32800.0;3;2;32.0;0;12;à pied;non
+Informatique;manager;Master;36;9.9;74800.0;4;4;33.9;4;4;voiture;non
+Informatique;junior;Bac;31;1.1;28100.0;3;1;16.2;4;12;voiture;oui
+Ressources humaines;confirmé;Licence;26;1.4;33300.0;3;1;33.7;4;5;voiture;oui
+Ressources humaines;junior;Master;31;7.3;26400.0;3;3;44.8;2;5;voiture;non
+Production;senior;Master;43;4.2;40200.0;2;1;14.7;0;6;voiture;oui
+Production;junior;Master;39;8.4;26200.0;3;1;25.8;0;12;transports en commun;oui
+Production;junior;Master;32;11.1;24800.0;3;4;22.1;0;9;transports en commun;non
+Ressources humaines;senior;Licence;45;9.5;64100.0;4;1;15.9;0;11;voiture;non
+Comptabilité;junior;Bac;34;2.4;29300.0;3;1;3.1;2;3;transports en commun;non
+Production;junior;Master;41;8.6;22200.0;3;1;16.0;0;2;transports en commun;oui
+Ressources humaines;confirmé;Master;38;4.7;37400.0;5;1;1.0;2;0;à pied;non
+Logistique;junior;Bac;48;6.4;26900.0;2;2;4.5;0;6;transports en commun;non
+Informatique;senior;Doctorat;24;3.7;46500.0;3;0;3.0;4;4;transports en commun;non
+Informatique;junior;Licence;32;3.1;44400.0;3;1;50.0;2;7;voiture;non
+Marketing;confirmé;Licence;48;6.2;35500.0;5;0;16.3;1;14;voiture;non
+Ressources humaines;senior;Master;35;4.6;38800.0;3;0;24.6;0;3;à pied;oui
+Logistique;junior;Master;24;4.0;24800.0;1;2;26.6;1;10;voiture;oui
+Informatique;confirmé;Master;35;11.1;38900.0;2;2;4.3;4;5;voiture;non
+Informatique;junior;Bac;38;9.6;27800.0;4;3;8.4;2;10;transports en commun;non
+Production;junior;Master;55;20.1;30300.0;3;0;38.3;0;5;à pied;non
+Ressources humaines;manager;Licence;33;2.6;46300.0;2;0;38.1;3;3;transports en commun;oui
+Informatique;confirmé;Licence;35;5.5;36800.0;2;2;13.9;4;4;voiture;non
+Informatique;junior;Licence;36;1.4;30100.0;3;4;7.3;3;3;vélo;non
+Logistique;senior;Doctorat;27;3.0;48500.0;3;1;2.3;1;4;transports en commun;non
+Informatique;junior;Master;33;6.3;33600.0;3;4;6.3;0;8;voiture;non
+Logistique;confirmé;Master;31;8.5;35600.0;4;1;14.7;1;5;à pied;non
+Logistique;confirmé;Master;44;3.1;30500.0;3;2;10.3;0;5;transports en commun;oui
+Comptabilité;manager;Licence;42;5.6;68100.0;3;1;45.2;1;1;voiture;non
+Logistique;junior;Licence;26;6.0;29100.0;4;1;11.6;1;6;voiture;non
+Logistique;confirmé;Licence;50;9.9;33800.0;2;2;35.5;1;10;voiture;non
+Production;confirmé;Master;24;4.0;41300.0;5;1;21.7;0;8;transports en commun;non
+Logistique;confirmé;Licence;30;4.8;35400.0;3;0;18.6;0;19;à pied;non
+Production;confirmé;Licence;40;10.6;33600.0;2;2;20.8;0;8;voiture;non
+Informatique;senior;Master;52;17.1;51800.0;3;1;3.9;2;13;voiture;non
+Production;junior;Master;44;7.3;28900.0;2;2;24.1;0;9;vélo;non
+Production;manager;Master;30;10.0;88500.0;3;2;16.0;0;1;voiture;non
+Comptabilité;confirmé;Licence;32;10.6;45500.0;4;0;30.7;0;11;voiture;non
+Informatique;manager;Bac;46;19.2;70600.0;2;1;4.4;0;11;transports en commun;non
+Marketing;junior;Master;36;7.0;25100.0;1;1;15.5;1;8;voiture;oui
+Production;junior;Master;29;9.0;24500.0;3;1;31.8;0;17;voiture;oui
+Comptabilité;senior;Master;54;8.8;51600.0;2;3;6.8;4;3;à pied;non
+Ressources humaines;senior;Doctorat;50;0.2;51400.0;4;1;9.2;2;2;voiture;non
+Production;junior;Bac;32;0.7;31300.0;3;2;3.6;0;9;voiture;non
+Marketing;junior;Licence;46;3.6;28300.0;4;1;1.7;1;9;transports en commun;non
+Logistique;confirmé;Master;26;6.0;29400.0;4;1;20.0;0;12;vélo;oui
+Informatique;confirmé;Doctorat;29;1.5;31300.0;3;6;33.0;3;13;voiture;oui
+Marketing;junior;Bac;42;6.9;26800.0;3;3;22.3;0;6;voiture;non
+Production;confirmé;Licence;45;2.9;38300.0;4;1;15.6;0;14;transports en commun;non
+Marketing;junior;Master;22;2.0;29900.0;3;3;30.1;1;2;voiture;non
+Marketing;confirmé;Master;22;2.0;34300.0;2;3;9.2;2;17;voiture;oui
+Logistique;confirmé;Licence;59;15.1;38300.0;4;1;9.5;1;8;vélo;non
+Logistique;confirmé;Bac;43;7.4;32300.0;4;1;20.0;0;1;voiture;non
+Informatique;senior;Licence;33;12.0;53900.0;3;1;32.7;2;10;transports en commun;non
+Production;confirmé;Licence;57;13.8;37000.0;2;0;16.5;0;4;voiture;non
+Marketing;senior;Master;29;9.0;61000.0;5;1;1.5;0;1;voiture;non
+Logistique;confirmé;Bac;51;12.1;36000.0;5;2;20.6;1;4;voiture;non
+Informatique;confirmé;Licence;61;1.8;38300.0;5;0;9.8;1;8;voiture;non
+Informatique;confirmé;Licence;35;3.5;34600.0;4;0;22.1;4;1;à pied;non
+Comptabilité;junior;Licence;22;2.0;25000.0;2;1;29.0;4;16;transports en commun;oui
+Comptabilité;junior;Licence;47;6.4;30100.0;4;1;5.0;1;5;voiture;non
+Comptabilité;junior;Licence;26;6.0;30600.0;3;0;9.9;4;15;voiture;non
+Informatique;confirmé;Master;33;13.0;38200.0;4;1;8.9;4;5;transports en commun;non
+Comptabilité;confirmé;Master;42;15.5;36200.0;3;2;27.0;3;5;voiture;non
+Logistique;junior;Bac;35;4.3;32600.0;4;2;6.1;0;7;transports en commun;non
+Logistique;senior;Licence;41;2.5;53500.0;2;0;22.3;1;5;voiture;non
+Production;manager;Master;27;7.0;73500.0;3;0;29.5;0;6;voiture;non
+Informatique;senior;Bac;37;9.9;58400.0;3;3;6.4;4;5;voiture;non
+Logistique;confirmé;Master;46;4.2;34000.0;3;0;19.9;1;7;voiture;oui
+Informatique;junior;Licence;51;3.1;32100.0;3;4;5.9;2;14;transports en commun;non
+Logistique;confirmé;Licence;27;7.0;36700.0;4;1;7.5;0;1;voiture;non
+Marketing;confirmé;Master;29;9.0;28500.0;5;1;15.3;1;5;voiture;non
+Production;junior;Master;30;2.3;31800.0;4;2;3.1;0;5;voiture;non
+Logistique;junior;Bac;22;2.0;24700.0;3;0;13.0;0;20;voiture;oui
+Informatique;senior;Licence;48;4.3;57500.0;4;2;3.0;4;15;voiture;non
+Production;confirmé;Licence;40;7.3;39100.0;4;0;6.9;0;33;voiture;non
+Informatique;confirmé;Bac;22;2.0;33900.0;3;1;24.2;2;16;voiture;oui
+Logistique;confirmé;Licence;40;2.8;32700.0;1;4;41.2;1;3;à pied;oui
+Informatique;senior;Licence;42;7.3;45900.0;4;0;15.3;3;12;transports en commun;non
+Informatique;confirmé;Bac;30;1.8;47700.0;2;3;5.7;1;7;à pied;non
+Comptabilité;confirmé;Bac;53;6.9;44900.0;1;1;22.1;0;5;voiture;non
+Production;confirmé;Licence;38;8.2;35700.0;4;2;26.2;0;5;transports en commun;non
+Marketing;confirmé;Doctorat;50;14.7;35300.0;2;1;9.6;2;1;transports en commun;non
+Production;confirmé;Master;44;5.3;32100.0;4;1;11.3;0;6;voiture;oui
+Production;senior;Licence;41;1.0;46300.0;4;2;20.1;0;4;voiture;non
+Logistique;senior;Bac;37;0.9;41100.0;3;1;9.3;0;26;transports en commun;oui
+Marketing;senior;Master;39;3.7;52500.0;3;0;36.0;2;5;transports en commun;non
+Comptabilité;manager;Licence;37;3.4;64200.0;3;1;15.2;4;6;voiture;non
+Production;junior;Bac;28;8.0;33200.0;3;2;16.9;0;10;vélo;non
+Logistique;senior;Doctorat;28;6.2;52500.0;5;0;5.1;0;3;transports en commun;non
+Informatique;confirmé;Licence;36;13.8;34600.0;5;1;8.1;4;11;transports en commun;non
+Comptabilité;confirmé;Bac;37;1.1;36700.0;2;1;12.7;2;6;voiture;non
+Production;senior;Bac;23;3.0;39000.0;5;1;10.2;0;7;voiture;oui
+Production;confirmé;Licence;37;4.4;32100.0;3;3;14.8;0;12;transports en commun;oui
+Ressources humaines;junior;Master;40;1.9;29400.0;5;1;3.3;3;7;transports en commun;non
+Production;confirmé;Bac;37;6.5;41500.0;3;2;9.1;0;6;voiture;non
+Production;confirmé;Bac;44;2.0;35100.0;3;1;14.9;0;7;voiture;oui
+Informatique;confirmé;Master;22;2.0;41600.0;4;3;29.1;2;9;voiture;non
+Informatique;senior;Doctorat;37;3.8;66500.0;4;2;38.0;1;4;voiture;non
+Ressources humaines;junior;Bac;37;4.7;28600.0;2;2;19.4;3;2;vélo;non
+Logistique;confirmé;Licence;38;0.5;29500.0;3;1;24.1;0;10;transports en commun;oui
+Comptabilité;confirmé;Licence;33;10.3;36500.0;5;2;10.1;4;5;transports en commun;non
+Production;junior;Licence;52;5.0;24800.0;3;3;2.6;0;1;voiture;non
+Comptabilité;confirmé;Licence;44;10.2;32900.0;3;1;20.8;3;4;à pied;non
+Logistique;junior;Master;48;10.8;32000.0;2;2;8.6;1;3;voiture;non
+Ressources humaines;confirmé;Licence;27;0.3;42700.0;3;2;9.0;1;5;à pied;non
+Ressources humaines;senior;Master;37;0.2;46900.0;2;2;20.1;3;4;vélo;non
+Comptabilité;confirmé;Master;29;3.5;34200.0;3;2;7.1;3;3;vélo;non
+Informatique;junior;Bac;54;0.7;29200.0;4;6;20.3;4;5;transports en commun;non
+Informatique;junior;Bac;30;2.4;27400.0;2;1;19.2;4;8;voiture;oui
+Production;senior;Licence;35;4.6;45400.0;4;2;12.6;0;7;voiture;non
+Informatique;confirmé;Master;42;9.6;41800.0;3;2;11.3;0;8;transports en commun;non
+Logistique;senior;Licence;39;6.9;45000.0;3;2;22.8;0;4;transports en commun;non
+Informatique;junior;Bac;33;1.8;28300.0;3;1;35.4;0;2;voiture;oui
+Production;senior;Bac;31;11.0;43100.0;3;1;20.8;0;5;vélo;non
+Logistique;junior;Licence;22;2.0;25800.0;4;1;11.1;1;4;à pied;non
+Logistique;senior;Licence;22;2.0;44000.0;3;2;26.4;1;6;transports en commun;oui
+Logistique;confirmé;Bac;31;3.1;42100.0;3;1;20.8;0;15;à pied;non
+Production;confirmé;Bac;48;4.1;31700.0;3;2;9.4;0;19;voiture;oui
+Informatique;confirmé;Master;40;4.3;45600.0;2;0;18.2;2;5;transports en commun;non
+Informatique;junior;Licence;38;6.1;37400.0;2;4;52.0;3;5;transports en commun;non
+Comptabilité;junior;Master;28;3.6;24700.0;3;4;27.1;1;3;transports en commun;oui
+Marketing;junior;Licence;52;10.9;27100.0;3;0;14.4;1;7;à pied;non
+Production;junior;Bac;46;3.0;28500.0;3;1;9.5;0;9;voiture;oui
+Production;confirmé;Bac;36;6.4;32900.0;3;3;10.5;0;5;vélo;non
+Logistique;junior;Licence;46;2.7;26300.0;3;0;20.3;1;10;voiture;non
+Informatique;confirmé;Doctorat;58;3.1;39800.0;3;0;17.6;3;14;à pied;non
+Comptabilité;confirmé;Licence;39;0.8;36500.0;2;2;7.4;2;8;voiture;oui
+Comptabilité;confirmé;Licence;28;8.0;31500.0;5;0;39.3;1;1;vélo;non
+Logistique;confirmé;Master;36;4.6;33300.0;3;0;65.2;1;16;à pied;oui
+Informatique;junior;Licence;38;18.0;35100.0;4;3;31.2;3;24;à pied;non
+Informatique;senior;Bac;62;7.9;57000.0;3;1;7.4;3;6;transports en commun;non
+Logistique;confirmé;Licence;41;9.9;36600.0;2;2;5.6;0;4;voiture;non
+Production;confirmé;Licence;33;1.0;33000.0;2;2;24.9;0;9;vélo;oui
+Informatique;confirmé;Licence;37;5.3;44700.0;4;1;5.8;2;11;à pied;non
+Logistique;junior;Licence;35;5.0;27800.0;3;2;35.0;0;4;à pied;non
+Informatique;confirmé;Master;44;1.8;41400.0;4;2;40.0;3;14;voiture;non
+Production;junior;Licence;30;10.0;28600.0;4;3;35.8;0;4;à pied;non
+Production;junior;Licence;39;19.0;27000.0;4;0;16.9;0;10;transports en commun;non
+Production;junior;Bac;47;3.2;28300.0;3;3;19.0;0;4;transports en commun;non
+Ressources humaines;manager;Master;38;14.6;58000.0;4;0;9.6;4;9;voiture;non
+Comptabilité;confirmé;Master;42;8.3;37900.0;3;1;14.9;4;1;transports en commun;non
+Informatique;confirmé;Bac;26;1.4;32800.0;2;1;37.8;1;2;voiture;oui
+Comptabilité;confirmé;Bac;27;1.9;38300.0;3;3;7.5;0;24;transports en commun;non
+Marketing;senior;Licence;42;3.6;45200.0;3;3;35.3;1;8;à pied;non
+Marketing;senior;Bac;25;5.0;45900.0;4;0;6.5;1;11;vélo;oui
+Logistique;junior;Licence;31;0.9;25300.0;1;1;12.1;0;17;voiture;oui
+Ressources humaines;confirmé;Master;31;2.2;44400.0;4;0;12.6;0;8;vélo;non
+Logistique;junior;Licence;34;2.7;26500.0;3;1;24.8;1;12;à pied;oui
+Informatique;junior;Licence;35;5.5;27600.0;4;0;25.8;0;18;transports en commun;non
+Informatique;confirmé;Bac;28;3.6;38700.0;3;4;2.5;1;2;transports en commun;non
+Logistique;junior;Master;39;6.8;31200.0;5;3;33.5;1;5;vélo;non
+Comptabilité;junior;Master;24;1.8;26500.0;3;1;2.4;1;8;voiture;non
+Production;senior;Master;49;8.1;48300.0;5;2;17.6;0;4;à pied;non
+Production;confirmé;Master;28;8.0;40300.0;4;0;6.0;0;2;à pied;non
+Marketing;confirmé;Master;23;1.9;37500.0;3;0;3.3;2;12;transports en commun;non
+Comptabilité;senior;Licence;32;3.4;49400.0;2;1;15.0;3;6;transports en commun;non
+Informatique;senior;Doctorat;39;0.9;42100.0;3;0;21.1;4;4;vélo;non
+Comptabilité;junior;Doctorat;40;6.0;26100.0;4;2;17.0;1;5;vélo;non
+Comptabilité;junior;Licence;27;2.6;28000.0;5;2;6.3;1;5;à pied;non
+Production;manager;Bac;31;9.6;57800.0;3;3;11.7;0;16;à pied;non
+Logistique;confirmé;Bac;55;8.7;29600.0;2;0;16.8;0;5;voiture;oui
+Informatique;junior;Master;32;5.1;30800.0;4;0;13.6;2;16;vélo;non
+Ressources humaines;junior;Master;25;5.0;25500.0;4;1;20.9;0;3;vélo;non
+Ressources humaines;confirmé;Licence;33;3.8;33500.0;4;1;16.3;2;5;voiture;non
+Ressources humaines;confirmé;Master;46;9.0;39500.0;3;1;3.8;2;8;transports en commun;non
+Logistique;junior;Licence;33;3.7;25300.0;3;4;22.8;0;6;voiture;oui
+Logistique;senior;Bac;35;6.1;47400.0;2;0;21.3;0;10;voiture;non
+Comptabilité;manager;Master;42;1.5;59900.0;3;0;9.2;1;3;transports en commun;oui
+Comptabilité;junior;Licence;44;2.6;28300.0;2;0;25.9;1;13;voiture;oui
+Marketing;confirmé;Bac;28;5.3;40700.0;3;1;11.0;1;9;voiture;non
+Informatique;junior;Bac;30;3.0;28300.0;3;1;32.2;1;5;transports en commun;oui
+Production;confirmé;Doctorat;36;1.0;34600.0;4;1;42.6;0;10;voiture;oui
+Production;confirmé;Doctorat;51;5.2;33800.0;3;1;9.5;0;21;voiture;oui
+Logistique;senior;Master;32;11.7;47500.0;3;2;17.2;0;8;vélo;non
+Ressources humaines;junior;Master;38;2.7;26100.0;3;0;13.0;0;7;vélo;oui
+Logistique;manager;Master;53;2.7;57500.0;4;1;40.5;0;11;voiture;oui
+Informatique;senior;Master;37;6.4;56600.0;4;1;9.7;3;9;transports en commun;non
+Comptabilité;confirmé;Bac;33;6.3;36800.0;4;2;14.7;3;11;voiture;non
+Production;senior;Bac;46;3.5;50600.0;2;4;6.3;0;8;transports en commun;non
+Production;senior;Bac;43;6.8;56400.0;3;2;12.0;0;7;voiture;non
+Ressources humaines;manager;Master;35;1.6;50400.0;3;0;23.7;0;1;vélo;oui
+Ressources humaines;confirmé;Licence;51;3.9;35100.0;4;1;9.0;3;20;voiture;non
+Production;senior;Licence;38;10.6;50400.0;5;1;8.1;0;6;à pied;non
+Logistique;senior;Master;31;3.3;37300.0;5;4;36.9;1;3;transports en commun;oui
+Production;senior;Licence;47;7.0;47900.0;5;2;30.4;0;4;transports en commun;non
+Production;junior;Doctorat;29;1.9;28000.0;2;3;11.7;0;7;voiture;oui
+Production;senior;Licence;25;5.0;47700.0;3;0;14.5;0;2;voiture;non
+Ressources humaines;confirmé;Licence;39;2.8;35300.0;3;3;4.0;2;3;voiture;oui
+Production;junior;Master;31;1.3;22400.0;3;1;32.2;0;1;voiture;oui
+Ressources humaines;confirmé;Master;49;3.8;39500.0;4;4;31.1;0;5;voiture;non
+Marketing;confirmé;Licence;29;4.6;35700.0;3;3;17.2;2;7;transports en commun;oui
+Production;confirmé;Master;27;4.0;36400.0;4;1;19.2;0;8;transports en commun;oui
+Informatique;senior;Bac;37;5.5;45600.0;2;1;5.8;1;21;transports en commun;non
+Ressources humaines;senior;Bac;56;7.8;46700.0;3;3;10.7;3;8;voiture;non
+Informatique;senior;Doctorat;29;5.6;48900.0;4;4;23.1;4;7;voiture;non
+Logistique;junior;Bac;43;3.2;24300.0;5;2;11.5;1;6;transports en commun;non
+Informatique;confirmé;Master;50;8.9;43900.0;4;3;31.4;1;7;voiture;non
+Logistique;junior;Doctorat;41;4.4;30200.0;5;1;21.3;1;5;transports en commun;non
+Comptabilité;confirmé;Bac;36;7.1;29900.0;3;0;24.6;3;7;transports en commun;non
+Production;confirmé;Licence;35;1.9;29800.0;3;1;22.0;0;9;vélo;oui
+Ressources humaines;manager;Licence;50;6.5;53800.0;2;1;16.9;0;2;voiture;oui
+Marketing;junior;Bac;38;4.0;31600.0;4;2;10.9;0;7;transports en commun;non
+Informatique;junior;Master;33;5.4;30400.0;5;1;7.8;2;2;voiture;non
+Production;manager;Master;42;3.6;61200.0;3;2;21.4;0;4;vélo;non
+Production;junior;Master;30;2.4;26300.0;3;1;38.9;0;14;voiture;oui
+Marketing;junior;Master;36;9.3;25100.0;5;1;3.8;1;3;voiture;non
+Informatique;junior;Doctorat;43;2.0;33700.0;2;3;15.8;3;11;vélo;non
+Production;manager;Master;43;12.8;59000.0;4;3;21.3;0;6;transports en commun;non
+Informatique;manager;Licence;42;3.2;54500.0;3;2;11.8;0;4;voiture;oui
+Marketing;confirmé;Licence;41;3.1;36400.0;2;3;19.2;3;2;à pied;non
+Marketing;confirmé;Doctorat;46;4.0;34300.0;2;3;10.9;0;2;voiture;oui
+Ressources humaines;manager;Licence;23;3.0;65100.0;3;2;30.9;3;9;transports en commun;non
+Production;manager;Master;22;2.0;64500.0;4;1;46.7;0;24;voiture;non
+Marketing;junior;Master;38;13.9;27900.0;4;1;15.3;2;18;vélo;non
+Comptabilité;senior;Master;44;5.4;46300.0;4;1;18.1;4;8;voiture;non
+Marketing;confirmé;Licence;37;0.8;41000.0;2;0;9.6;1;2;voiture;non
+Comptabilité;junior;Master;32;12.0;28900.0;1;0;15.0;1;37;voiture;non
+Marketing;junior;Master;50;2.3;30300.0;3;3;11.2;0;2;voiture;non
+Logistique;junior;Master;43;5.6;26100.0;4;2;27.1;0;3;transports en commun;non
+Logistique;confirmé;Licence;27;2.7;34300.0;5;1;6.5;1;7;vélo;non
+Production;senior;Bac;45;11.4;49200.0;3;1;9.6;0;23;vélo;non
+Logistique;junior;Master;25;5.0;26700.0;5;3;32.5;0;2;à pied;oui
+Production;senior;Licence;48;5.5;41900.0;3;2;8.3;0;1;voiture;oui
+Marketing;confirmé;Licence;38;4.9;43500.0;1;2;18.1;3;5;voiture;non
+Ressources humaines;confirmé;Licence;32;1.8;34800.0;5;3;46.1;1;4;voiture;non
+Ressources humaines;confirmé;Licence;29;7.7;35800.0;5;0;12.9;2;9;transports en commun;non
+Logistique;junior;Licence;45;3.0;26100.0;3;1;11.9;1;6;transports en commun;oui
+Logistique;junior;Bac;47;2.5;30300.0;4;1;6.3;0;6;transports en commun;non
+Logistique;junior;Bac;28;1.4;29200.0;2;3;13.7;0;9;vélo;oui
+Logistique;junior;Licence;36;3.5;35000.0;4;2;5.3;1;8;voiture;non
+Production;senior;Bac;43;1.7;42400.0;4;2;27.1;0;4;voiture;oui
+Production;manager;Master;38;7.1;67200.0;4;3;12.6;0;7;voiture;non
+Production;confirmé;Bac;46;9.4;32000.0;3;2;16.4;0;2;transports en commun;non
+Informatique;confirmé;Master;29;3.5;37500.0;3;1;2.2;2;3;voiture;non
+Logistique;junior;Master;59;4.9;24500.0;3;0;30.5;0;8;voiture;oui
+Ressources humaines;junior;Licence;40;2.7;28900.0;3;1;39.5;1;7;voiture;oui
+Informatique;confirmé;Master;27;1.5;43100.0;3;2;21.6;3;9;à pied;non
+Informatique;confirmé;Master;46;10.5;41800.0;4;1;29.6;0;9;voiture;non
+Marketing;confirmé;Licence;29;4.8;40200.0;1;0;11.5;1;8;voiture;non
+Logistique;manager;Master;42;0.9;53400.0;3;2;19.2;0;18;à pied;oui
+Informatique;senior;Licence;35;8.7;49200.0;2;4;5.4;0;9;transports en commun;non
+Informatique;confirmé;Master;31;9.1;40200.0;4;0;17.8;2;6;transports en commun;non
+Production;junior;Licence;38;5.9;32800.0;2;1;23.8;0;3;transports en commun;non
+Ressources humaines;senior;Licence;34;4.2;45100.0;3;1;26.1;1;3;transports en commun;oui
+Production;confirmé;Licence;45;5.3;36900.0;2;2;7.7;0;10;transports en commun;non
+Production;confirmé;Master;35;3.4;36800.0;5;1;35.8;0;6;à pied;non
+Informatique;confirmé;Doctorat;41;1.5;33000.0;3;2;17.2;0;2;à pied;oui
+Informatique;junior;Bac;22;1.6;31700.0;3;0;12.2;0;2;à pied;non
+Ressources humaines;manager;Doctorat;42;4.3;54500.0;3;1;51.7;1;11;transports en commun;oui
+Production;confirmé;Master;52;6.8;37600.0;4;2;14.6;0;7;transports en commun;non
+Logistique;senior;Master;22;2.0;47100.0;3;1;14.6;0;11;voiture;non
+Informatique;junior;Master;34;1.8;32600.0;2;0;12.0;0;20;transports en commun;oui
+Informatique;confirmé;Master;34;6.9;44400.0;4;1;16.4;0;5;voiture;non
+Informatique;senior;Bac;52;7.4;54000.0;3;2;8.1;0;5;voiture;non
+Logistique;confirmé;Master;42;2.6;34100.0;4;2;14.8;1;10;à pied;non
+Marketing;senior;Bac;32;4.5;44400.0;4;1;16.0;2;34;voiture;oui
+Informatique;junior;Bac;27;3.2;31900.0;4;1;5.5;0;8;voiture;non
+Comptabilité;confirmé;Licence;44;2.6;41800.0;4;1;6.0;4;5;transports en commun;non
+Production;confirmé;Master;35;3.0;44100.0;1;4;34.3;0;9;transports en commun;non
+Production;senior;Bac;28;1.6;38700.0;2;1;10.8;0;19;voiture;oui
+Production;confirmé;Bac;30;10.0;41400.0;3;3;3.1;0;7;voiture;non
+Logistique;confirmé;Bac;41;12.5;31900.0;5;2;5.2;0;3;à pied;non
+Logistique;senior;Bac;38;14.3;48000.0;3;3;15.7;1;4;transports en commun;non
+Production;senior;Master;38;3.0;47400.0;5;2;24.4;0;1;transports en commun;non
+Logistique;senior;Licence;39;2.5;45900.0;5;3;6.4;0;6;voiture;non
+Marketing;confirmé;Master;42;1.2;40200.0;3;1;48.6;2;6;voiture;oui
+Logistique;senior;Licence;29;8.4;43500.0;3;1;17.9;0;7;voiture;non
+Logistique;junior;Master;47;6.8;34200.0;2;1;62.1;0;12;à pied;non
+Comptabilité;junior;Master;27;2.8;25900.0;3;1;34.9;4;6;transports en commun;non
+Informatique;confirmé;Master;56;3.7;40700.0;3;0;23.6;4;10;transports en commun;non
+Informatique;senior;Master;28;8.0;46200.0;3;2;6.2;4;5;voiture;non
+Production;manager;Bac;35;15.0;57200.0;3;2;33.5;0;11;voiture;non
+Logistique;senior;Bac;39;18.7;41400.0;3;1;18.7;0;2;voiture;non
+Marketing;senior;Bac;33;3.9;47100.0;3;0;7.7;3;4;voiture;non
+Production;confirmé;Master;43;11.3;34900.0;3;0;12.4;0;10;voiture;non
+Ressources humaines;manager;Master;31;6.1;65000.0;4;1;19.1;4;1;vélo;non
+Ressources humaines;senior;Licence;47;4.5;42300.0;4;0;19.9;2;11;transports en commun;oui
+Marketing;junior;Master;29;4.0;38500.0;3;3;10.2;4;5;voiture;non
+Logistique;confirmé;Licence;40;10.1;36100.0;3;3;10.5;0;6;voiture;non
+Production;senior;Licence;36;5.2;46000.0;3;1;10.8;0;14;voiture;oui
+Informatique;junior;Licence;34;4.9;31400.0;3;1;34.8;1;7;vélo;non
+Informatique;junior;Bac;42;3.3;29400.0;3;2;18.2;1;8;transports en commun;non
+Logistique;junior;Licence;36;1.5;28500.0;4;0;21.4;1;10;à pied;non
+Ressources humaines;senior;Licence;37;2.1;43700.0;4;2;6.6;4;18;à pied;non
+Production;senior;Master;26;6.0;43700.0;5;1;16.8;0;7;voiture;non
+Production;junior;Master;36;2.7;30700.0;4;1;25.9;0;3;voiture;non
+Production;confirmé;Licence;43;0.6;34400.0;4;2;16.1;0;7;voiture;oui
+Production;confirmé;Licence;36;8.9;33300.0;3;0;14.4;0;11;voiture;non
+Informatique;junior;Master;47;11.0;30300.0;4;5;15.8;0;5;voiture;non
+Production;junior;Licence;44;8.0;27000.0;4;1;17.3;0;6;voiture;non
+Informatique;confirmé;Master;23;3.0;35900.0;2;4;21.5;0;4;transports en commun;non
+Production;junior;Bac;40;4.6;27500.0;4;4;1.2;0;3;voiture;non
+Logistique;confirmé;Master;48;7.0;34900.0;5;2;16.3;0;7;transports en commun;non
+Ressources humaines;manager;Bac;36;2.4;58100.0;3;0;11.6;2;4;voiture;oui
+Informatique;confirmé;Licence;35;9.7;38000.0;4;1;25.2;0;4;voiture;non
+Ressources humaines;confirmé;Licence;30;10.0;39100.0;4;0;16.1;3;3;à pied;non
+Marketing;junior;Licence;45;4.6;27500.0;3;1;26.5;2;12;transports en commun;non
+Ressources humaines;junior;Licence;52;4.0;28800.0;2;3;0.7;2;10;voiture;non
+Comptabilité;confirmé;Master;35;3.5;32100.0;4;3;46.8;1;4;transports en commun;oui
+Comptabilité;junior;Doctorat;48;8.2;23900.0;4;1;4.6;2;6;voiture;non

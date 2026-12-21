@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# Secrets et configuration locale
+.env
+*.pem
+*.key
+
+# Données personnelles : seuls les exemples de sample_data/ sont versionnés
+data/
+*.parquet
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environnements virtuels Python
+.venv*/
