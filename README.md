@@ -67,11 +67,9 @@ La première ligne demande à une bibliothèque interne de Streamlit (protobuf) 
 streamlit run app.py
 ```
 
-Ouvre ensuite **http://localhost:8501** dans ton navigateur (il ne s'ouvre pas tout seul). `Ctrl+C` dans le terminal arrête l'application.
+Ouvre ensuite **http://localhost:8501** dans le navigateur.
 
 ## Configuration
-
-Aucun secret n'est nécessaire. Une seule variable facultative, décrite dans `.env.example` :
 
 | Variable | Rôle | Défaut |
 |---|---|---|
