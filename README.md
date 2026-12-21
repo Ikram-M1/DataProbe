@@ -137,23 +137,3 @@ scripts/                   Benchmark, génération du CSV d'exemple, test naviga
 sample_data/               CSV d'exemple
 docs/                      Documentation technique, guide, résultats, captures
 ```
-
-## Limites
-
-- Classification tabulaire uniquement (colonnes numériques et catégorielles), 20 000 lignes maximum par défaut.
-- Les détecteurs signalent des **suspects**, pas des certitudes : la validation humaine est le principe du produit. Une anomalie naturelle peut être signalée à tort.
-- Le gain avant/après dépend du jeu et du modèle : il peut être faible ou négatif. Le rapport l'affiche tel quel.
-- Les seuils (réglages avancés) sont des valeurs par défaut raisonnables, pas des valeurs optimales pour tous les jeux.
-- Le score de qualité est une heuristique de lecture, pas une mesure normalisée.
-- Le dépôt n'a pas été publié sur GitHub par l'auteur de ce code : voir « Publication » ci-dessous.
-
-## Publication sur GitHub
-
-```bash
-git init && git add . && git commit -m "DataProbe v1.0"
-git branch -M main
-git remote add origin https://github.com/<ton-compte>/dataprobe.git
-git push -u origin main
-```
-
-Vérifie avant le push qu'aucun fichier `.env` n'est suivi (`git status`). Le `.gitignore` l'exclut déjà.
