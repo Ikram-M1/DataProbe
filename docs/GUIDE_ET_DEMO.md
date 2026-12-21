@@ -16,7 +16,7 @@
 
 **Lire le résultat avec prudence.** Une amélioration faible, voire nulle, est un résultat normal : un modèle robuste au bruit n'a pas toujours besoin de données plus propres. Une colonne en fuite supprimée fait baisser le score « avant/après » brut dans le mode import, car le jeu de test contient aussi la fuite ; c'est la comparaison « avant, sans la colonne supprimée » qui isole l'effet du nettoyage.
 
-## Scénario de démonstration (5 à 7 minutes)
+## Scénario de démonstration
 
 Préparation : `streamlit run app.py`.
 
